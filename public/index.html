@@ -190,7 +190,7 @@ button { font-family: inherit; }
       <a href="#como-trabajo" style="color: #17253D; text-decoration: none">Cómo trabajo</a>
       <a href="#contacto" style="color: #17253D; text-decoration: none">Contacto</a>
       <a href="#contacto" onclick="openContactModal(event)" class="btn" style="background: #2453FF; color: #FFFFFF; text-decoration: none; padding: 0 16px; min-height: 36px; border-radius: 8px; font-weight: 600; display: inline-flex; align-items: center">Solicitá tu app</a>
-      <a href="https://wa.me/5493815000000" target="_blank" rel="noopener" style="border: 1px solid #0E1726; color: #0E1726; text-decoration: none; padding: 0 14px; min-height: 36px; border-radius: 8px; font-weight: 600; display: inline-flex; align-items: center">WhatsApp</a>
+      <a href="https://wa.me/5493815549057?text=Hola%2C%20vengo%20del%20sitio%20web%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" style="border: 1px solid #0E1726; color: #0E1726; text-decoration: none; padding: 0 14px; min-height: 36px; border-radius: 8px; font-weight: 600; display: inline-flex; align-items: center">WhatsApp</a>
     </div>
   </nav>
 </header>
@@ -677,18 +677,18 @@ button { font-family: inherit; }
       </fieldset>
 
       <label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 600; color: #0E1726">
-        ¿Dónde te respondo?
-        <input type="text" id="formContacto" name="contacto" placeholder="Email o WhatsApp" required style="min-height: 48px; border-radius: 8px; border: 1px solid #C9D2DE; background: #FFFFFF; color: #0E1726; padding: 0 14px; font: inherit; font-weight: 400; font-size: 16px">
+        ¿Querés que también te escribamos por email?
+        <input type="text" id="formContacto" name="contacto" type="email" placeholder="nombre@empresa.com (opcional)" style="min-height: 48px; border-radius: 8px; border: 1px solid #C9D2DE; background: #FFFFFF; color: #0E1726; padding: 0 14px; font: inherit; font-weight: 400; font-size: 16px">
       </label>
 
-      <button type="submit" id="submitBtn" class="btn" style="align-self: flex-start; min-height: 48px; border: 0; border-radius: 8px; background: #2453FF; color: #FFFFFF; padding: 0 22px; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Solicitá tu app</button>
+      <button type="submit" id="submitBtn" class="btn" style="align-self: flex-start; min-height: 48px; border: 0; border-radius: 8px; background: #2453FF; color: #FFFFFF; padding: 0 22px; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer">Enviar por WhatsApp</button>
       <div id="formStatusMsg" style="font-size: 14px; display: none;"></div>
     </form>
   </div>
 
   <!-- Cards inferiores de contacto -->
   <div style="width: 100%; display: flex; flex-wrap: wrap; gap: 20px">
-    <a href="https://wa.me/5493815000000" target="_blank" rel="noopener" class="rv card" style="flex: 1 1 380px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 8px; text-decoration: none; color: #0E1726; box-shadow: 0 0 2px rgba(0,0,0,.12), 0 8px 24px rgba(14,23,38,.06); display: flex; flex-direction: column; transition-delay: 25ms">
+    <a href="https://wa.me/5493815549057?text=Hola%2C%20vengo%20del%20sitio%20web%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" class="rv card" style="flex: 1 1 380px; min-width: 0; background: #FFFFFF; border-radius: 24px; padding: 8px; text-decoration: none; color: #0E1726; box-shadow: 0 0 2px rgba(0,0,0,.12), 0 8px 24px rgba(14,23,38,.06); display: flex; flex-direction: column; transition-delay: 25ms">
       <div style="border-radius: 16px; overflow: hidden; height: 150px">
         <div class="zoom" aria-hidden="true" style="height: 100%; background-color: #0B0D3A; background-image: linear-gradient(rgba(108,123,255,.14) 1px, transparent 1px), linear-gradient(90deg, rgba(108,123,255,.14) 1px, transparent 1px); background-size: 28px 28px; position: relative">
           <div style="position: absolute; left: 28px; bottom: -30px; width: 170px; height: 120px; border: 6px solid #3DF5A1; border-radius: 26px"></div>
@@ -740,7 +740,7 @@ button { font-family: inherit; }
       </div>
       <div style="display: flex; flex-direction: column; gap: 10px; min-width: 150px">
         <strong style="font-size: 15px; font-weight: 600; color: #616161">Contacto</strong>
-        <a href="https://wa.me/5493815000000" target="_blank" rel="noopener" style="color: #262626; text-decoration: none">WhatsApp</a>
+        <a href="https://wa.me/5493815549057?text=Hola%2C%20vengo%20del%20sitio%20web%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" style="color: #262626; text-decoration: none">WhatsApp</a>
         <a href="mailto:daractivosdigitales@gmail.com" style="color: #262626; text-decoration: none">daractivosdigitales@gmail.com</a>
       </div>
       <div style="display: flex; flex-direction: column; gap: 10px; min-width: 150px">
@@ -766,7 +766,7 @@ button { font-family: inherit; }
 </footer>
 
 <!-- Botón Flotante de WhatsApp -->
-<a href="https://wa.me/5493815000000" target="_blank" rel="noopener" class="btn" style="position: fixed; right: 24px; bottom: 24px; z-index: 30; background: #2453FF; color: #FFFFFF; text-decoration: none; min-height: 48px; padding: 0 18px; border-radius: 8px; font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 0 2px rgba(0,0,0,.12), 0 8px 24px rgba(14,23,38,.2)">
+<a href="https://wa.me/5493815549057?text=Hola%2C%20vengo%20del%20sitio%20web%20y%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" class="btn" style="position: fixed; right: 24px; bottom: 24px; z-index: 30; background: #2453FF; color: #FFFFFF; text-decoration: none; min-height: 48px; padding: 0 18px; border-radius: 8px; font-weight: 600; font-size: 15px; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 0 2px rgba(0,0,0,.12), 0 8px 24px rgba(14,23,38,.2)">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg>
   Solicitá tu app por WhatsApp
 </a>
@@ -1132,67 +1132,78 @@ document.getElementById('contactModal')?.addEventListener('click', (e) => {
   if (e.target.id === 'contactModal') closeContactModal();
 });
 
-// Modal Form Submission
-function handleModalFormSubmit(e) {
-  e.preventDefault();
-  const nombre = document.getElementById('modalNombre').value.trim();
-  const empresa = document.getElementById('modalEmpresa').value.trim();
-  const problema = document.getElementById('modalProblema').value.trim();
-  const contacto = document.getElementById('modalContacto').value.trim();
-  const submitBtn = document.getElementById('modalSubmitBtn');
-  const statusMsg = document.getElementById('modalStatusMsg');
+// Envío de los formularios: abre WhatsApp con la consulta armada
+// y manda una copia por email (Web3Forms) por si la persona no termina de enviarla.
+const WHATSAPP_NUMERO = '5493815549057';
 
-  if (!nombre || !problema || !contacto) {
-    alert('Por favor completa tu nombre, el problema que querés resolver y tu contacto.');
-    return;
-  }
+function armarMensajeWhatsApp(nombre, empresa, problema, presupuesto) {
+  const lineas = [
+    'Hola, vengo del sitio web.',
+    'Soy ' + nombre + (empresa ? ' de ' + empresa : '') + '.',
+    'Necesito: ' + problema,
+  ];
+  if (presupuesto) lineas.push('Presupuesto o tipo de solución: ' + presupuesto);
+  return lineas.join('\n');
+}
 
-  submitBtn.disabled = true;
-  submitBtn.textContent = 'Enviando...';
+function abrirWhatsApp(texto) {
+  const url = 'https://wa.me/' + WHATSAPP_NUMERO + '?text=' + encodeURIComponent(texto);
+  // Sin 'noopener' en window.open: con esa opción siempre devuelve null.
+  const ventana = window.open(url, '_blank');
+  if (ventana) ventana.opener = null;
+  else window.location.href = url;
+}
 
+function copiaPorEmail(nombre, empresa, problema, presupuesto, email, asunto) {
   const payload = {
     access_key: "ea13e0f9-daa7-4f26-9769-d4ad6d3ba265",
     name: nombre,
-    email: contacto.includes('@') ? contacto : "contacto@daractivosdigitales.com.ar",
-    phone: contacto,
-    message: `Empresa: ${empresa || 'No indicada'}\nPresupuesto/Interés: ${modalSelectedBudgetLabel || 'No seleccionado'}\nDetalle: ${problema}`,
-    subject: "Nueva consulta desde DAR Activos Digitales (Modal)",
+    email: email || "contacto@daractivosdigitales.com.ar",
+    message: `Empresa: ${empresa || 'No indicada'}\nPresupuesto/Interés: ${presupuesto || 'No seleccionado'}\nDetalle: ${problema}\nEmail: ${email || 'No indicado'}\n(Se abrió WhatsApp para enviar la consulta.)`,
+    subject: asunto,
     from_name: "DAR Activos Digitales"
   };
-
   fetch("https://api.web3forms.com/submit", {
     method: "POST",
+    keepalive: true,
     headers: { "Content-Type": "application/json", "Accept": "application/json" },
     body: JSON.stringify(payload)
-  })
-  .then(async (res) => {
-    let json = await res.json();
-    if (res.status === 200) {
-      statusMsg.style.display = 'block';
-      statusMsg.style.color = '#0E7C66';
-      statusMsg.style.fontWeight = '600';
-      statusMsg.textContent = '¡Listo! Recibimos tu consulta. Te respondemos en menos de un día hábil.';
-      submitBtn.textContent = 'Consulta enviada ✓';
-      submitBtn.style.background = '#0E7C66';
-      document.getElementById('modalContactForm').reset();
-      setTimeout(() => {
-        closeContactModal();
-      }, 2500);
-    } else {
-      statusMsg.style.display = 'block';
-      statusMsg.style.color = '#C92A2A';
-      statusMsg.textContent = 'Hubo un error al enviar. Por favor contactanos directamente por WhatsApp.';
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Enviar consulta';
-    }
-  })
-  .catch((err) => {
+  }).catch(() => {});
+}
+
+function enviarFormulario(ids, presupuesto, asunto) {
+  const nombre = document.getElementById(ids.nombre).value.trim();
+  const empresa = document.getElementById(ids.empresa).value.trim();
+  const problema = document.getElementById(ids.problema).value.trim();
+  const email = document.getElementById(ids.contacto).value.trim();
+  const statusMsg = document.getElementById(ids.estado);
+
+  if (!nombre || !problema) {
     statusMsg.style.display = 'block';
     statusMsg.style.color = '#C92A2A';
-    statusMsg.textContent = 'Error de conexión. Por favor escribinos por WhatsApp.';
-    submitBtn.disabled = false;
-    submitBtn.textContent = 'Enviar consulta';
-  });
+    statusMsg.textContent = 'Completá tu nombre y lo que necesitás resolver.';
+    return false;
+  }
+
+  abrirWhatsApp(armarMensajeWhatsApp(nombre, empresa, problema, presupuesto));
+  copiaPorEmail(nombre, empresa, problema, presupuesto, email, asunto);
+
+  statusMsg.style.display = 'block';
+  statusMsg.style.color = '#0E7C66';
+  statusMsg.style.fontWeight = '600';
+  statusMsg.textContent = 'Se abrió WhatsApp con tu consulta: tocá Enviar para mandarla.';
+  return true;
+}
+
+// Formulario dentro del modal
+function handleModalFormSubmit(e) {
+  e.preventDefault();
+  const ok = enviarFormulario(
+    { nombre: 'modalNombre', empresa: 'modalEmpresa', problema: 'modalProblema', contacto: 'modalContacto', estado: 'modalStatusMsg' },
+    modalSelectedBudgetLabel,
+    "Nueva consulta desde DAR Activos Digitales (Modal)"
+  );
+  if (ok) setTimeout(() => { closeContactModal(); }, 4000);
 }
 
 // Hero Pause Toggle
@@ -1253,64 +1264,14 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// Form Submission with Web3Forms (In-page)
+// Formulario de la página
 function handleFormSubmit(e) {
   e.preventDefault();
-  const nombre = document.getElementById('formNombre').value.trim();
-  const empresa = document.getElementById('formEmpresa').value.trim();
-  const problema = document.getElementById('formProblema').value.trim();
-  const contacto = document.getElementById('formContacto').value.trim();
-  const submitBtn = document.getElementById('submitBtn');
-  const statusMsg = document.getElementById('formStatusMsg');
-
-  if (!nombre || !problema || !contacto) {
-    alert('Por favor completa tu nombre, el problema que querés resolver y tu contacto.');
-    return;
-  }
-
-  submitBtn.disabled = true;
-  submitBtn.textContent = 'Enviando...';
-
-  const payload = {
-    access_key: "ea13e0f9-daa7-4f26-9769-d4ad6d3ba265",
-    name: nombre,
-    email: contacto.includes('@') ? contacto : "contacto@daractivosdigitales.com.ar",
-    phone: contacto,
-    message: `Empresa: ${empresa || 'No indicada'}\nPresupuesto/Interés: ${selectedBudgetLabel || 'No seleccionado'}\nProblema: ${problema}`,
-    subject: "Nueva solicitud de app — DAR Activos Digitales",
-    from_name: "DAR Activos Digitales"
-  };
-
-  fetch("https://api.web3forms.com/submit", {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "Accept": "application/json" },
-    body: JSON.stringify(payload)
-  })
-  .then(async (res) => {
-    let json = await res.json();
-    if (res.status === 200) {
-      statusMsg.style.display = 'block';
-      statusMsg.style.color = '#0E7C66';
-      statusMsg.style.fontWeight = '600';
-      statusMsg.textContent = '¡Listo! Recibimos tu consulta. Te respondemos en menos de un día hábil.';
-      submitBtn.textContent = 'Solicitud enviada ✓';
-      submitBtn.style.background = '#0E7C66';
-      document.getElementById('contactForm').reset();
-    } else {
-      statusMsg.style.display = 'block';
-      statusMsg.style.color = '#C92A2A';
-      statusMsg.textContent = 'Hubo un error al enviar. Por favor escribinos por WhatsApp.';
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Solicitá tu app';
-    }
-  })
-  .catch((err) => {
-    statusMsg.style.display = 'block';
-    statusMsg.style.color = '#C92A2A';
-    statusMsg.textContent = 'Error de conexión. Por favor escribinos directamente por WhatsApp.';
-    submitBtn.disabled = false;
-    submitBtn.textContent = 'Solicitá tu app';
-  });
+  enviarFormulario(
+    { nombre: 'formNombre', empresa: 'formEmpresa', problema: 'formProblema', contacto: 'formContacto', estado: 'formStatusMsg' },
+    selectedBudgetLabel,
+    "Nueva solicitud de app — DAR Activos Digitales"
+  );
 }
 </script>
 
@@ -1360,11 +1321,11 @@ function handleFormSubmit(e) {
       </fieldset>
 
       <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; color: #0E1726">
-        ¿Dónde te respondo?
-        <input type="text" id="modalContacto" name="contacto" placeholder="Email o WhatsApp con código de área" required style="min-height: 44px; border-radius: 8px; border: 1px solid #C9D2DE; background: #FFFFFF; color: #0E1726; padding: 0 14px; font: inherit; font-size: 15px">
+        ¿Querés que también te escribamos por email?
+        <input type="text" id="modalContacto" name="contacto" type="email" placeholder="nombre@empresa.com (opcional)" style="min-height: 44px; border-radius: 8px; border: 1px solid #C9D2DE; background: #FFFFFF; color: #0E1726; padding: 0 14px; font: inherit; font-size: 15px">
       </label>
 
-      <button type="submit" id="modalSubmitBtn" class="btn" style="min-height: 48px; border: 0; border-radius: 8px; background: #2453FF; color: #FFFFFF; padding: 0 24px; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer; transition: background .2s">Enviar consulta</button>
+      <button type="submit" id="modalSubmitBtn" class="btn" style="min-height: 48px; border: 0; border-radius: 8px; background: #2453FF; color: #FFFFFF; padding: 0 24px; font: inherit; font-weight: 600; font-size: 16px; cursor: pointer; transition: background .2s">Enviar por WhatsApp</button>
       <div id="modalStatusMsg" style="font-size: 14px; display: none; line-height: 1.4"></div>
     </form>
   </div>
