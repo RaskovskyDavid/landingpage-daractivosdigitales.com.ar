@@ -14,6 +14,8 @@
 <style>
 /* Reset & Base */
 *, *::before, *::after { box-sizing: border-box; }
+/* Evita el scroll horizontal en celulares (la animación del hero se pasa del ancho). 'clip' no rompe el menú fijo. */
+html, body { overflow-x: clip; }
 body {
   margin: 0;
   background: #F4FAFD;
