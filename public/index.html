@@ -667,11 +667,11 @@ button { font-family: inherit; }
       <fieldset style="border: 0; margin: 0; padding: 0">
         <legend style="font-size: 15px; font-weight: 600; color: #0E1726; padding: 0; margin-bottom: 10px">¿Cuál es tu presupuesto o servicio de interés?</legend>
         <div style="display: flex; flex-wrap: wrap; gap: 8px" id="budgetPillsContainer">
-          <button type="button" class="pill" onclick="selectBudget(0, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">Landing simple (~USD 160)</button>
-          <button type="button" class="pill" onclick="selectBudget(1, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">Web corporativa (~USD 260)</button>
-          <button type="button" class="pill" onclick="selectBudget(2, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">E-commerce / Tienda (~USD 450)</button>
-          <button type="button" class="pill" onclick="selectBudget(3, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">Chatbot de ventas (~USD 500 + abono)</button>
-          <button type="button" class="pill" onclick="selectBudget(4, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">Agente de transacciones (~USD 3.500 + abono)</button>
+          <button type="button" class="pill" onclick="selectBudget(0, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">Landing simple (~$249.000)</button>
+          <button type="button" class="pill" onclick="selectBudget(1, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">Web corporativa (~$399.000)</button>
+          <button type="button" class="pill" onclick="selectBudget(2, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">E-commerce / Tienda (~$699.000)</button>
+          <button type="button" class="pill" onclick="selectBudget(3, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">Chatbot de ventas (~$799.000 + abono)</button>
+          <button type="button" class="pill" onclick="selectBudget(4, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">Agente de transacciones (~$5.500.000 + abono)</button>
           <button type="button" class="pill" onclick="selectBudget(5, this)" style="min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; transition: all .2s">A convenir / Todavía no sé</button>
         </div>
       </fieldset>
@@ -1052,11 +1052,11 @@ function switchRole(idx) {
 
 // Budget selection
 const budgetOptions = [
-  'Landing simple (~USD 160)',
-  'Web corporativa (~USD 260)',
-  'E-commerce / Tienda (~USD 450)',
-  'Chatbot de ventas (~USD 500 + abono)',
-  'Agente de transacciones (~USD 3.500 + abono)',
+  'Landing simple (~$249.000)',
+  'Web corporativa (~$399.000)',
+  'E-commerce / Tienda (~$699.000)',
+  'Chatbot de ventas (~$799.000 + abono)',
+  'Agente de transacciones (~$5.500.000 + abono)',
   'A convenir / Todavía no sé'
 ];
 
@@ -1350,11 +1350,11 @@ function handleFormSubmit(e) {
       <fieldset style="border: 0; margin: 0; padding: 0">
         <legend style="font-size: 14px; font-weight: 600; color: #0E1726; padding: 0; margin-bottom: 8px">Presupuesto o tipo de solución:</legend>
         <div style="display: flex; flex-wrap: wrap; gap: 6px" id="modalBudgetContainer">
-          <button type="button" class="modal-pill" onclick="selectModalBudget(0, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">Landing simple (~USD 160)</button>
-          <button type="button" class="modal-pill" onclick="selectModalBudget(1, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">Web corporativa (~USD 260)</button>
-          <button type="button" class="modal-pill" onclick="selectModalBudget(2, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">E-commerce (~USD 450)</button>
-          <button type="button" class="modal-pill" onclick="selectModalBudget(3, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">Chatbot (~USD 500 + abono)</button>
-          <button type="button" class="modal-pill" onclick="selectModalBudget(4, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">Agente transacciones (~USD 3.500 + abono)</button>
+          <button type="button" class="modal-pill" onclick="selectModalBudget(0, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">Landing simple (~$249.000)</button>
+          <button type="button" class="modal-pill" onclick="selectModalBudget(1, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">Web corporativa (~$399.000)</button>
+          <button type="button" class="modal-pill" onclick="selectModalBudget(2, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">E-commerce (~$699.000)</button>
+          <button type="button" class="modal-pill" onclick="selectModalBudget(3, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">Chatbot (~$799.000 + abono)</button>
+          <button type="button" class="modal-pill" onclick="selectModalBudget(4, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">Agente transacciones (~$5.500.000 + abono)</button>
           <button type="button" class="modal-pill" onclick="selectModalBudget(5, this)" style="min-height: 38px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DDE8; background: #FFFFFF; color: #142F99; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; transition: all .2s">A convenir / Todavía no sé</button>
         </div>
       </fieldset>
