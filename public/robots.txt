@@ -1,0 +1,5 @@
+# DAR Activos Digitales: el sitio es público y puede leerlo cualquier buscador o asistente de IA.
+User-agent: *
+Allow: /
+
+Sitemap: https://daractivosdigitales.com.ar/sitemap.xml

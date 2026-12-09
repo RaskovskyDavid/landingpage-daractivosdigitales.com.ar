@@ -1,0 +1,27 @@
+# DAR Activos Digitales
+
+> Estudio de software de San Miguel de Tucumán, Argentina. Desarrolla páginas web, apps a medida, tiendas digitales y chatbots de ventas para WhatsApp e Instagram, y mantiene o renueva sistemas de empresas (.NET y SQL Server). Lo dirige el ingeniero David Ariel Raskovsky, con más de 10 años desarrollando sistemas para bancos e industria (Accenture, Banco Galicia, entre otros).
+
+Trabaja con precio fijo y alcance cerrado: diagnóstico inicial de 30 minutos, propuesta con entregables y fechas, y puesta en marcha con capacitación. El código, las cuentas y los datos quedan a nombre del cliente. Atiende en español, en Tucumán y de forma remota en toda Argentina.
+
+## Servicios
+
+- [Chatbots de ventas](https://daractivosdigitales.com.ar/#servicios): responden por WhatsApp o Instagram, arman el pedido, mandan el link de pago y reservan turnos las 24 horas.
+- [Páginas web](https://daractivosdigitales.com.ar/#servicios): sitios rápidos y preparados para buscadores, para que el negocio aparezca y reciba consultas.
+- [Apps a medida](https://daractivosdigitales.com.ar/#servicios): para clientes o equipos, en el celular y la computadora.
+- [Tiendas digitales](https://daractivosdigitales.com.ar/#servicios): catálogo, carrito y cobro online con Mercado Pago o tarjeta.
+- [Sistemas para empresas](https://daractivosdigitales.com.ar/#servicios): arreglo, mejora o renovación por etapas del sistema que la empresa ya usa.
+
+## Precios de referencia (pesos argentinos)
+
+- Landing simple: desde unos $249.000
+- Web corporativa: desde unos $399.000
+- Tienda online: desde unos $699.000
+- Chatbot de ventas: desde unos $799.000 más un abono mensual
+
+## Contacto
+
+- [WhatsApp](https://wa.me/5493815549057)
+- Email: daractivosdigitales@gmail.com
+- [LinkedIn de David Ariel Raskovsky](https://www.linkedin.com/in/david-ariel-raskovsky/)
+- [Política de privacidad](https://daractivosdigitales.com.ar/privacy-policy)
