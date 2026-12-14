@@ -23,6 +23,11 @@ Trabaja con precio fijo y alcance cerrado: diagnóstico inicial de 30 minutos, p
 - Mini tienda por WhatsApp: abono mensual fijo, sin comisión por pedido (consultar precio)
 - IA ordenada (precios de lanzamiento, dólares estadounidenses): Diagnóstico (3 días) US$150 descontable del sprint; Sprint de IA ordenada o Sprint de producto (2 semanas) desde US$1.500; Sprint + 3 meses de acompañamiento US$2.400
 
+## Blog
+
+- [Blog de DAR Activos Digitales](https://daractivosdigitales.com.ar/blog): notas sobre cómo pasar de prototipos hechos con IA a productos ordenados con pruebas y Clean Code.
+- [¿Cómo llegamos acá?](https://daractivosdigitales.com.ar/blog/como-llegamos-aca): de una idea a un producto en producción en dos días: caos primero, orden después.
+
 ## Preguntas frecuentes
 
 - [Preguntas frecuentes](https://daractivosdigitales.com.ar/#preguntas): ubicación, servicios, precios, proceso y propiedad del código.
