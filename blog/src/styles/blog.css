@@ -673,11 +673,19 @@ button:focus-visible {
   }
 
   .footer-inner {
-    padding: 44px 20px 28px;
+    padding: 44px 20px 88px;
   }
 
   .footer-copy {
     margin-left: 0;
+  }
+
+  .byline-sep-date {
+    display: none;
+  }
+
+  .article-byline time {
+    flex-basis: 100%;
   }
 }
 
@@ -691,10 +699,6 @@ button:focus-visible {
     bottom: 14px;
     font-size: 14px;
     padding: 0 14px;
-  }
-
-  body {
-    padding-bottom: 64px;
   }
 }
 
