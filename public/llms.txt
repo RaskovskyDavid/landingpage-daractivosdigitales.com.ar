@@ -6,6 +6,8 @@ Trabaja con precio fijo y alcance cerrado: diagnóstico inicial de 30 minutos, p
 
 ## Servicios
 
+- [Mini tienda por WhatsApp](https://daractivosdigitales.com.ar/mini-tienda): catálogo online para carnicerías, rotiserías y tiendas de barrio; tus clientes arman el pedido y te llega completo por WhatsApp, sin app y sin comisión por venta.
+- [IA ordenada (de prototipo hecho con IA a producto)](https://daractivosdigitales.com.ar/servicios/ia-ordenada): ordenamiento de prototipos hechos con IA en 2 semanas con pruebas y Clean Code; diagnóstico en 3 días a precio fijo.
 - [Chatbots de ventas](https://daractivosdigitales.com.ar/servicios/chatbots-whatsapp): responden por WhatsApp o Instagram, arman el pedido, mandan el link de pago y reservan turnos las 24 horas.
 - [Páginas web](https://daractivosdigitales.com.ar/servicios/paginas-web-apps-tiendas): sitios rápidos y preparados para buscadores, para que el negocio aparezca y reciba consultas.
 - [Apps a medida](https://daractivosdigitales.com.ar/servicios/paginas-web-apps-tiendas): para clientes o equipos, en el celular y la computadora.
@@ -18,6 +20,8 @@ Trabaja con precio fijo y alcance cerrado: diagnóstico inicial de 30 minutos, p
 - Web corporativa: desde unos $399.000
 - Tienda online: desde unos $699.000
 - Chatbot de ventas: desde unos $799.000 más un abono mensual
+- Mini tienda por WhatsApp: abono mensual fijo, sin comisión por pedido (consultar precio)
+- IA ordenada (precios de lanzamiento, dólares estadounidenses): Diagnóstico (3 días) US$150 descontable del sprint; Sprint de IA ordenada o Sprint de producto (2 semanas) desde US$1.500; Sprint + 3 meses de acompañamiento US$2.400
 
 ## Preguntas frecuentes
 
