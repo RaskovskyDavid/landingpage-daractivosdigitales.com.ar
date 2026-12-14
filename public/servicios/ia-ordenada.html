@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prototipo hecho con IA a producto en 2 semanas | DAR</title>
+<meta name="description" content="Ordenamos tu prototipo hecho con IA con pruebas y Clean Code. Diagnóstico en 3 días y sprint de 2 semanas a precio fijo. Tucumán, Argentina y Latinoamérica.">
+<meta name="keywords" content="prototipo hecho con IA a producción, desarrollo con IA Argentina, consultoría Clean Code">
+<link rel="canonical" href="https://daractivosdigitales.com.ar/servicios/ia-ordenada">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="alternate icon" type="image/png" href="/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="DAR Activos Digitales">
+<meta property="og:url" content="https://daractivosdigitales.com.ar/servicios/ia-ordenada">
+<meta property="og:title" content="Prototipo hecho con IA a producto en 2 semanas | DAR">
+<meta property="og:description" content="Ordenamos tu prototipo hecho con IA con pruebas y Clean Code. Diagnóstico en 3 días y sprint de 2 semanas a precio fijo. Tucumán, Argentina y Latinoamérica.">
+<meta property="og:image" content="https://daractivosdigitales.com.ar/img/og-dar.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prototipo hecho con IA a producto en 2 semanas | DAR">
+<meta name="twitter:description" content="Ordenamos tu prototipo hecho con IA con pruebas y Clean Code. Diagnóstico en 3 días y sprint de 2 semanas a precio fijo. Tucumán, Argentina y Latinoamérica.">
+<meta name="twitter:image" content="https://daractivosdigitales.com.ar/img/og-dar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body {
+  margin: 0;
+  background: #F4FAFD;
+  color: #17253D;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.65;
+}
+a { color: #142F99; text-decoration: none; }
+a:hover { color: #2453FF; }
+a:focus-visible, summary:focus-visible { outline: 2px solid #00D4FF; outline-offset: 3px; }
+
+.wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px 96px; }
+.migas { font-size: 14px; color: #3B4A63; margin-bottom: 24px; }
+.migas a { color: #3B4A63; }
+h1 {
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #0A2540;
+  margin: 0 0 12px;
+}
+.autor { font-size: 14px; color: #4A6280; margin: 0 0 28px; }
+.resumen {
+  background: #FFFFFF;
+  border: 1px solid rgba(10, 37, 64, 0.10);
+  border-top: 2px solid #00D4FF;
+  border-radius: 12px;
+  padding: 24px 26px;
+  margin: 0 0 40px;
+  box-shadow: 0 2px 18px rgba(10, 37, 64, 0.06);
+}
+.resumen p { margin: 0 0 12px; font-size: 17px; }
+.resumen p:last-of-type { margin-bottom: 18px; }
+.resumen .prueba { font-size: 15px; color: #4A6280; }
+
+h2 {
+  font-size: clamp(22px, 2.6vw, 28px);
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #0A2540;
+  margin: 44px 0 14px;
+}
+p { margin: 0 0 14px; font-size: 17px; }
+
+.lista-puntos {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.lista-puntos li {
+  background: #FFFFFF;
+  border: 1px solid rgba(10, 37, 64, 0.10);
+  border-radius: 12px;
+  padding: 18px 20px;
+  font-size: 16px;
+  box-shadow: 0 1px 6px rgba(10, 37, 64, 0.04);
+}
+.lista-puntos strong {
+  display: block;
+  color: #0A2540;
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.pasos {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.pasos li {
+  background: #FFFFFF;
+  border: 1px solid rgba(10, 37, 64, 0.10);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.paso-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 500;
+  color: #0099CC;
+}
+.pasos strong {
+  color: #0A2540;
+  font-size: 17px;
+}
+.pasos span.paso-desc {
+  font-size: 15px;
+  color: #17253D;
+}
+
+.caso {
+  margin-top: 16px;
+  background: #0A2540;
+  color: #FFFFFF;
+  border-radius: 14px;
+  padding: 28px;
+}
+.caso-rule {
+  width: 40px;
+  height: 2px;
+  background: #00D4FF;
+  margin-bottom: 14px;
+}
+.caso p {
+  color: #D8E6F0;
+  font-size: 16px;
+  margin: 0 0 16px;
+}
+.caso a {
+  color: #00D4FF;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.caso a:hover { color: #7AEAFF; }
+
+/* Tabla de precios de lanzamiento */
+.tabla-wrap {
+  margin: 18px 0 16px;
+  background: #FFFFFF;
+  border: 1px solid rgba(10, 37, 64, 0.10);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 16px rgba(10, 37, 64, 0.05);
+}
+table.precios {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+table.precios thead {
+  background: #0A2540;
+  color: #FFFFFF;
+}
+table.precios th {
+  text-align: left;
+  font-weight: 600;
+  padding: 14px 18px;
+  font-size: 14px;
+}
+table.precios td {
+  padding: 15px 18px;
+  border-top: 1px solid rgba(10, 37, 64, 0.08);
+  vertical-align: top;
+}
+table.precios tbody tr:first-child td { border-top: 0; }
+table.precios .col-servicio { font-weight: 600; color: #0A2540; }
+table.precios .col-duracion { color: #4A6280; white-space: nowrap; }
+table.precios .col-precio {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 14px;
+  color: #0A2540;
+}
+table.precios .col-precio strong { font-weight: 600; }
+.nota-precio { font-size: 15px; color: #4A6280; }
+
+details {
+  background: #FFFFFF;
+  border: 1px solid rgba(10, 37, 64, 0.08);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 0 0 10px;
+}
+summary { font-weight: 600; cursor: pointer; color: #0A2540; }
+details p { margin: 10px 0 0; font-size: 16px; }
+
+.cta {
+  margin: 48px 0 0;
+  background: #0A2540;
+  color: #FFFFFF;
+  border-radius: 16px;
+  padding: 36px 32px;
+}
+.cta h2 { color: #FFFFFF; margin: 0 0 10px; }
+.cta p { color: #D8E6F0; margin: 0 0 22px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: 8px;
+  background: #2453FF;
+  color: #FFFFFF;
+  font-weight: 600;
+  font-size: 15px;
+  transition: background-color 200ms ease;
+}
+.btn:hover { background: #1A3FCC; color: #FFFFFF; }
+.btn-cyan {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: 8px;
+  background: #00D4FF;
+  color: #0A2540;
+  font-weight: 700;
+  font-size: 15px;
+  transition: background-color 200ms ease;
+}
+.btn-cyan:hover { background: #7AEAFF; color: #0A2540; }
+.otros { margin-top: 32px; font-size: 15px; color: #4A6280; }
+
+@media (max-width: 768px) {
+  .header-links { display: none !important; }
+  .pasos { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .wrap { padding: 32px 18px 72px; }
+  .cta { padding: 28px 22px; }
+  table.precios thead { display: none; }
+  table.precios, table.precios tbody, table.precios tr, table.precios td {
+    display: block;
+    width: 100%;
+  }
+  table.precios tr {
+    padding: 16px;
+    border-top: 1px solid rgba(10, 37, 64, 0.10);
+  }
+  table.precios tbody tr:first-child { border-top: 0; }
+  table.precios td {
+    padding: 3px 0;
+    border: 0;
+  }
+  table.precios .col-duracion { white-space: normal; font-size: 14px; }
+  table.precios .col-precio { margin-top: 4px; }
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Service",
+   "@id": "https://daractivosdigitales.com.ar/servicios/ia-ordenada#service",
+   "name": "IA ordenada: de prototipo hecho con IA a producto",
+   "serviceType": "Ordenamiento de prototipos hechos con IA con pruebas y Clean Code",
+   "url": "https://daractivosdigitales.com.ar/servicios/ia-ordenada",
+   "provider": {
+    "@id": "https://daractivosdigitales.com.ar/#org"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Tucumán"
+    },
+    {
+     "@type": "Country",
+     "name": "Argentina"
+    },
+    {
+     "@type": "Place",
+     "name": "Latinoamérica"
+    }
+   ],
+   "description": "Ordenamos tu prototipo hecho con IA en 2 semanas, con pruebas automáticas y criterios de Clean Code. Diagnóstico en 3 días y sprint a precio fijo."
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Inicio",
+     "item": "https://daractivosdigitales.com.ar/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "IA ordenada",
+     "item": "https://daractivosdigitales.com.ar/servicios/ia-ordenada"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Y si mi código es un desastre?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mejor: para eso está el diagnóstico. En 3 días sabés si conviene ordenarlo o rehacerlo, y cuánto cuesta cada camino."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Con qué tecnologías trabajan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Con la que ya tenés, si sirve. Si conviene cambiarla, lo justificamos con mediciones y lo hacemos por lotes, como en el caso de la mini tienda."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿De quién es el código?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Tuyo, desde el primer día, en tu propio repositorio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué hacen con mis datos y accesos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Trabajamos con accesos mínimos, nunca copiamos claves a chats ni documentos, y al terminar te devolvemos el control completo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Por qué precio fijo y no por hora?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Porque la IA nos hace más rápidos, y esa ventaja tiene que ser tuya, no una factura más larga."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header style="background: #FFFFFF; border-bottom: 1px solid #E3E8EF">
+  <nav aria-label="Principal" style="max-width: 1280px; margin: 0 auto; padding: 0 32px; min-height: 56px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
+    <a href="/" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #0E1726">
+      <span aria-hidden="true" style="width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center">
+        <svg viewBox="0 0 36 36" width="34" height="34" fill="none" style="display: block">
+          <rect width="36" height="36" rx="9" fill="#0B0D3A"/>
+          <rect x="5" y="21" width="26" height="10" rx="3" fill="#141852" stroke="#2453FF" stroke-width="1.2"/>
+          <line x1="8" y1="23.5" x2="28" y2="23.5" stroke="#3DF5A1" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="10" cy="27" r="1.5" fill="#3DF5A1"/>
+          <circle cx="14" cy="27" r="1.5" fill="#22D3EE"/>
+          <circle cx="18" cy="27" r="1.5" fill="#3DF5A1"/>
+          <circle cx="22" cy="27" r="1.5" fill="#22D3EE"/>
+          <circle cx="26" cy="27" r="1.5" fill="#3DF5A1"/>
+          <path d="M9 7h14l4 4v12.5H9V7z" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1" stroke-width="0.8"/>
+          <rect x="11.5" y="10" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A"/>
+          <rect x="15" y="10" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A"/>
+          <rect x="20" y="10" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A"/>
+          <rect x="23.5" y="10" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A"/>
+          <rect x="13" y="13" width="1.8" height="1.2" rx="0.3" fill="#2453FF"/>
+          <rect x="17" y="13" width="1.8" height="1.2" rx="0.3" fill="#2453FF"/>
+          <rect x="22" y="13" width="1.8" height="1.2" rx="0.3" fill="#2453FF"/>
+          <rect x="11.5" y="16" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A"/>
+          <rect x="15.5" y="16" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A"/>
+          <rect x="19" y="16" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A"/>
+          <rect x="23.5" y="16" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A"/>
+          <rect x="13.5" y="19" width="1.8" height="1.2" rx="0.3" fill="#14B8A6"/>
+          <rect x="17.5" y="19" width="1.8" height="1.2" rx="0.3" fill="#14B8A6"/>
+          <rect x="21.5" y="19" width="1.8" height="1.2" rx="0.3" fill="#14B8A6"/>
+        </svg>
+      </span>
+      <span style="font-weight: 600; font-size: 17px">DAR</span>
+      <span aria-hidden="true" style="width: 1px; height: 22px; background: #C9D2DE"></span>
+      <span style="font-weight: 500; font-size: 16px">Activos Digitales</span>
+    </a>
+    <div class="header-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-size: 14px; margin-left: auto">
+      <a href="/#servicios" style="color: #17253D; text-decoration: none">Servicios</a>
+      <a href="/mini-tienda" style="color: #17253D; text-decoration: none">Mini tienda</a>
+      <a href="/servicios/ia-ordenada" aria-current="page" style="color: #142F99; font-weight: 600; text-decoration: none">IA ordenada</a>
+      <a href="/#destacados" style="color: #17253D; text-decoration: none">Casos</a>
+      <a href="/#como-trabajo" style="color: #17253D; text-decoration: none">Cómo trabajo</a>
+      <a href="/#contacto" style="color: #17253D; text-decoration: none">Contacto</a>
+      <a href="https://wa.me/5493815549057?text=Hola%2C%20vengo%20del%20sitio%20y%20quiero%20un%20diagn%C3%B3stico%20de%20mi%20prototipo" target="_blank" rel="noopener" style="border: 1px solid #0E1726; color: #0E1726; text-decoration: none; padding: 0 14px; min-height: 36px; border-radius: 8px; font-weight: 600; display: inline-flex; align-items: center">WhatsApp</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+  <nav class="migas" aria-label="Migas de pan"><a href="/">Inicio</a> › IA ordenada</nav>
+  <article>
+    <h1>Tu prototipo hecho con IA, convertido en un producto que dura</h1>
+    <p class="autor">Por David Ariel Raskovsky, ingeniero en informática · San Miguel de Tucumán · Actualizado el 14 de diciembre de 2026</p>
+
+    <div class="resumen">
+      <p>Para emprendedores y PyMEs que construyeron rápido con IA y ahora cada cambio rompe algo. Lo ordenamos en 2 semanas, con pruebas.</p>
+      <p class="prueba">Caso real: un producto construido en 2 días y migrado de tecnología en 7 horas, sin cortar el servicio.</p>
+      <a class="btn" href="https://wa.me/5493815549057?text=Hola%2C%20vengo%20del%20sitio%20y%20quiero%20un%20diagn%C3%B3stico%20de%20mi%20prototipo" target="_blank" rel="noopener">Pedí tu diagnóstico</a>
+    </div>
+
+    <h2>«Funcionaba, hasta que lo empecé a tocar»</h2>
+    <ul class="lista-puntos">
+      <li>
+        <strong>Arreglo algo y se rompe otra cosa.</strong>
+        El código creció rápido y nadie sabe bien qué depende de qué.
+      </li>
+      <li>
+        <strong>No me animo a cambiarlo.</strong>
+        No hay pruebas, así que cada cambio es una apuesta.
+      </li>
+      <li>
+        <strong>No sé si rehacerlo o seguir.</strong>
+        Tirarlo da miedo, y seguir así también.
+      </li>
+    </ul>
+
+    <h2>Primero que funcione, después que quede bien</h2>
+    <ul class="lista-puntos">
+      <li>
+        <strong>Velocidad cuando importa.</strong>
+        Con IA validamos la idea rápido, sin frenar todo con procesos antes de saber qué construir.
+      </li>
+      <li>
+        <strong>Orden cuando ya sirve.</strong>
+        Reestructuramos con los criterios de Clean Code de Robert C. Martin: cada regla del negocio en un solo lugar, con pruebas automáticas. En nuestro caso, 54 pruebas en el primer lote.
+      </li>
+      <li>
+        <strong>Cambios sin miedo.</strong>
+        Migramos por lotes, cada uno revisado, y con vuelta atrás en menos de un minuto.
+      </li>
+    </ul>
+
+    <h2>Cómo funciona</h2>
+    <ol class="pasos">
+      <li>
+        <span class="paso-num">01</span>
+        <strong>Diagnóstico (3 días).</strong>
+        <span class="paso-desc">Revisamos tu prototipo o tu idea y te damos un plan por lotes con precio fijo.</span>
+      </li>
+      <li>
+        <span class="paso-num">02</span>
+        <strong>Sprint (2 semanas).</strong>
+        <span class="paso-desc">Ordenamos o construimos, con una demo cada semana.</span>
+      </li>
+      <li>
+        <span class="paso-num">03</span>
+        <strong>Entrega.</strong>
+        <span class="paso-desc">Producto en producción, con pruebas y documentación para operarlo.</span>
+      </li>
+      <li>
+        <span class="paso-num">04</span>
+        <strong>Acompañamiento (opcional).</strong>
+        <span class="paso-desc">8 horas por mes de mejoras y una revisión mensual de calidad.</span>
+      </li>
+    </ol>
+
+    <h2>Caso: la mini tienda</h2>
+    <div class="caso">
+      <div class="caso-rule" aria-hidden="true"></div>
+      <p>Un catálogo con pedidos por WhatsApp, construido en 2 días con IA. Cuando creció, una regla («este producto no está disponible») estaba escrita en 6 lugares distintos, y un producto sin stock se podía seguir comprando. Ahí ordenamos: las reglas quedaron en un solo lugar con pruebas, y cambiamos toda la tecnología en unas 7 horas sin cortar el servicio.</p>
+      <a href="/mini-tienda">Ver la mini tienda en funcionamiento</a>
+    </div>
+
+    <h2>Precios de lanzamiento</h2>
+    <p>Para los 3 primeros clientes, a cambio de publicar el caso:</p>
+    <div class="tabla-wrap">
+      <table class="precios">
+        <thead>
+          <tr>
+            <th scope="col">Servicio</th>
+            <th scope="col">Duración</th>
+            <th scope="col">Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-servicio">Diagnóstico</td>
+            <td class="col-duracion">3 días</td>
+            <td class="col-precio"><strong>US$150</strong>, se descuenta del sprint</td>
+          </tr>
+          <tr>
+            <td class="col-servicio">Sprint de IA ordenada</td>
+            <td class="col-duracion">2 semanas</td>
+            <td class="col-precio"><strong>desde US$1.500</strong></td>
+          </tr>
+          <tr>
+            <td class="col-servicio">Sprint de producto (de idea a producto)</td>
+            <td class="col-duracion">2 semanas</td>
+            <td class="col-precio"><strong>desde US$1.500</strong></td>
+          </tr>
+          <tr>
+            <td class="col-servicio">Sprint + 3 meses de acompañamiento</td>
+            <td class="col-duracion">2 semanas + 3 meses</td>
+            <td class="col-precio"><strong>US$2.400</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="nota-precio">Precio fijo, acordado después del diagnóstico. Sin sorpresas por hora.</p>
+
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Y si mi código es un desastre?</summary>
+      <p>Mejor: para eso está el diagnóstico. En 3 días sabés si conviene ordenarlo o rehacerlo, y cuánto cuesta cada camino.</p>
+    </details>
+    <details>
+      <summary>¿Con qué tecnologías trabajan?</summary>
+      <p>Con la que ya tenés, si sirve. Si conviene cambiarla, lo justificamos con mediciones y lo hacemos por lotes, como en el caso de la mini tienda.</p>
+    </details>
+    <details>
+      <summary>¿De quién es el código?</summary>
+      <p>Tuyo, desde el primer día, en tu propio repositorio.</p>
+    </details>
+    <details>
+      <summary>¿Qué hacen con mis datos y accesos?</summary>
+      <p>Trabajamos con accesos mínimos, nunca copiamos claves a chats ni documentos, y al terminar te devolvemos el control completo.</p>
+    </details>
+    <details>
+      <summary>¿Por qué precio fijo y no por hora?</summary>
+      <p>Porque la IA nos hace más rápidos, y esa ventaja tiene que ser tuya, no una factura más larga.</p>
+    </details>
+
+    <section class="cta">
+      <h2>Cada semana que pasa, el desorden crece</h2>
+      <p>El diagnóstico se descuenta completo si seguís con el sprint.</p>
+      <a class="btn-cyan" href="https://wa.me/5493815549057?text=Hola%2C%20vengo%20del%20sitio%20y%20quiero%20un%20diagn%C3%B3stico%20de%20mi%20prototipo" target="_blank" rel="noopener">Pedí tu diagnóstico</a>
+    </section>
+
+    <p class="otros">Otros servicios: <a href="/mini-tienda">Mini tienda por WhatsApp</a> · <a href="/servicios/chatbots-whatsapp">Chatbots de WhatsApp</a> · <a href="/servicios/paginas-web-apps-tiendas">Páginas web, apps y tiendas</a> · <a href="/servicios/sistemas-para-empresas">Sistemas para empresas</a></p>
+  </article>
+</main>
+
+<footer style="background: #F2F2F2; color: #616161">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 56px 32px 28px; display: flex; flex-direction: column; gap: 40px">
+    <div style="display: flex; flex-wrap: wrap; gap: 32px 56px; font-size: 13px">
+      <div style="display: flex; flex-direction: column; gap: 10px; min-width: 150px">
+        <strong style="font-size: 15px; font-weight: 600; color: #616161">Qué desarrollamos</strong>
+        <a href="/mini-tienda" style="color: #262626; text-decoration: none">Mini tienda por WhatsApp</a>
+        <a href="/servicios/ia-ordenada" style="color: #262626; text-decoration: none">Prototipo con IA a producto</a>
+        <a href="/servicios/paginas-web-apps-tiendas" style="color: #262626; text-decoration: none">Páginas web y tiendas</a>
+        <a href="/servicios/chatbots-whatsapp" style="color: #262626; text-decoration: none">Chatbots de ventas</a>
+        <a href="/servicios/sistemas-para-empresas" style="color: #262626; text-decoration: none">Sistemas para empresas</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px; min-width: 150px">
+        <strong style="font-size: 15px; font-weight: 600; color: #616161">Recursos</strong>
+        <a href="/#destacados" style="color: #262626; text-decoration: none">Casos reales</a>
+        <a href="/servicios/sistemas-para-empresas" style="color: #262626; text-decoration: none">Diagnóstico previo</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px; min-width: 150px">
+        <strong style="font-size: 15px; font-weight: 600; color: #616161">Sobre mí</strong>
+        <a href="/#trayectoria" style="color: #262626; text-decoration: none">Trayectoria</a>
+        <span style="color: #262626">San Miguel de Tucumán, Argentina</span>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px; min-width: 150px">
+        <strong style="font-size: 15px; font-weight: 600; color: #616161">Contacto</strong>
+        <a href="https://wa.me/5493815549057?text=Hola%2C%20vengo%20del%20sitio%20y%20quiero%20un%20diagn%C3%B3stico%20de%20mi%20prototipo" target="_blank" rel="noopener" style="color: #262626; text-decoration: none">WhatsApp</a>
+        <a href="mailto:daractivosdigitales@gmail.com" style="color: #262626; text-decoration: none">daractivosdigitales@gmail.com</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px; min-width: 150px">
+        <strong style="font-size: 15px; font-weight: 600; color: #616161">Perfiles</strong>
+        <a href="https://www.linkedin.com/company/dar-activos-digitales/" target="_blank" rel="noopener" style="color: #262626; text-decoration: none">LinkedIn de la empresa</a>
+        <a href="https://www.linkedin.com/in/david-ariel-raskovsky/" target="_blank" rel="noopener" style="color: #262626; text-decoration: none">LinkedIn de David</a>
+        <a href="https://github.com/RaskovskyDavid" target="_blank" rel="noopener" style="color: #262626; text-decoration: none">GitHub</a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px; min-width: 150px">
+        <strong style="font-size: 15px; font-weight: 600; color: #616161">Legales</strong>
+        <a href="/privacy-policy" style="color: #262626; text-decoration: none">Política de Privacidad</a>
+        <a href="/privacidad" style="color: #262626; text-decoration: none">Registro Privacidad</a>
+      </div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; font-size: 12px; color: #616161">
+      <span style="display: inline-flex; align-items: center; gap: 8px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18"/></svg>
+        Español (Argentina)
+      </span>
+      <a href="/privacy-policy" style="color: #616161;">Privacidad</a>
+      <span style="margin-left: auto">© 2026 DAR Activos Digitales · Ing. David Ariel Raskovsky</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
