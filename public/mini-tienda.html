@@ -338,13 +338,14 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .phone-bar {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   background: rgba(255, 255, 255, 0.08);
   border-radius: 10px;
-  padding: 7px 10px;
+  padding: 7px 9px;
   margin-bottom: 10px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 9.5px;
+  letter-spacing: -0.02em;
   color: #D8E6F0;
   overflow: hidden;
   white-space: nowrap;
@@ -529,9 +530,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 }
 .demo-url {
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 11.5px;
   color: var(--text-muted);
-  word-break: break-all;
+  overflow-wrap: break-word;
 }
 
 /* Precio */
@@ -859,7 +860,7 @@ details p {
           <div class="demo-info">
             <span class="demo-rubro">Tienda de ropa</span>
             <h3>Alma Indumentaria</h3>
-            <p class="demo-url">tienda.daractivosdigitales.com.ar/alma</p>
+            <p class="demo-url">tienda.daractivosdigitales.com.ar/<wbr>alma</p>
             <a class="btn-outline-dark" href="https://tienda.daractivosdigitales.com.ar/alma" target="_blank" rel="noopener">Abrir tienda de ropa</a>
           </div>
         </article>
@@ -877,7 +878,7 @@ details p {
           <div class="demo-info">
             <span class="demo-rubro">Rotisería</span>
             <h3>Rotisería Doña Elsa</h3>
-            <p class="demo-url">tienda.daractivosdigitales.com.ar/dona-elsa</p>
+            <p class="demo-url">tienda.daractivosdigitales.com.ar/<wbr>dona-elsa</p>
             <a class="btn-outline-dark" href="https://tienda.daractivosdigitales.com.ar/dona-elsa" target="_blank" rel="noopener">Abrir rotisería</a>
           </div>
         </article>
