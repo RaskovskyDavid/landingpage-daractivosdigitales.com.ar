@@ -27,9 +27,9 @@ En esa etapa el caos sirvió. Permitió probar el circuito completo en dos días
 
 El aviso llegó con un caso concreto. Un corte marcado como sin stock, Nalga, se podía agregar igual al carrito. En una pantalla aparecía no disponible, pero en otro punto de la tienda el botón seguía dejando sumarlo al pedido.
 
-Cuando entré a mirar el código para arreglarlo, encontré la causa enseguida. La regla de negocio que respondía una pregunta tan simple como "¿está disponible?" estaba repetida en 6 lugares distintos. Y cada uno decía algo diferente.
+Cuando entré a mirar el código para arreglarlo, encontré la causa enseguida. La regla de negocio que respondía una pregunta tan simple como "¿está disponible?" estaba repetida en 6 lugares distintos, con 2 formas diferentes de calcularla.
 
-Uno revisaba un campo, otro miraba una condición distinta y otro asumía un valor por defecto que ya no coincidía con el resto. Arreglar un solo lugar no alcanzaba porque los otros cinco seguían contradiciéndose.
+Arreglar un solo lugar no alcanzaba: mientras la regla siguiera repetida, tarde o temprano dos lugares iban a volver a contradecirse.
 
 Ese fue el punto de quiebre. El prototipo había probado que la idea servía, pero el desorden acumulado ya nos jugaba en contra. Cada cambio pequeño podía romper otra parte sin avisar. El error de Nalga nos mostró con total claridad que el caos ya había cumplido su función.
 
@@ -43,7 +43,7 @@ Ese primer lote de ordenamiento cerró con 54 pruebas automáticas. Por primera 
 
 Con esa base ordenada y verificable, pude dar el paso siguiente: cambiar la tecnología del frontend a Vite + Preact. El cambio tomó unas 7 horas. No se hizo apagando la tienda ni reescribiendo todo de golpe a ciegas. Se avanzó por lotes chicos, verificando cada paso y dejando siempre una vuelta atrás disponible, sin cortar el servicio en ningún momento.
 
-Esa es la diferencia entre un prototipo hecho con IA y un producto que podés sostener en producción. La velocidad inicial te ayuda a descubrir qué construir. El orden posterior es lo que hace que siga funcionando cuando ya hay clientes reales comprando.
+Esa es la diferencia entre un prototipo hecho con IA y un producto que podés sostener en producción. La velocidad inicial te ayuda a descubrir qué construir. El orden posterior es lo que hace que siga funcionando cuando lleguen los clientes.
 
 <aside class="post-cta" aria-label="Contacto y servicio IA ordenada">
   <div class="post-cta-rule" aria-hidden="true"></div>
