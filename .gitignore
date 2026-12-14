@@ -71,3 +71,7 @@ node_modules/
 # Agent internal configs
 .agents/
 skills-lock.json
+
+# Blog Astro build y cache
+public/blog/
+blog/.astro/
