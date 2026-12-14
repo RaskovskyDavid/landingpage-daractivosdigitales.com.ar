@@ -1,0 +1,75 @@
+---
+import { getCollection } from 'astro:content';
+import BlogLayout from '../layouts/BlogLayout.astro';
+import {
+  construirCanonicalBlog,
+  construirJsonLdBlog,
+  filtrarYOrdenarPosts,
+  formatearFechaIso,
+  formatearFechaLarga,
+} from '../lib/blog.mjs';
+
+const todos = await getCollection('posts');
+const posts = filtrarYOrdenarPosts(todos);
+const canonical = construirCanonicalBlog();
+const jsonLd = construirJsonLdBlog(posts);
+---
+
+<BlogLayout
+  title="Blog"
+  description="Notas sobre cómo llevar prototipos hechos con IA a producción, ordenamiento de código con pruebas y desarrollo de software para negocios."
+  canonical={canonical}
+  ogType="website"
+  jsonLd={jsonLd}
+>
+  <div class="blog-shell">
+    <nav class="migas" aria-label="Migas de pan">
+      <a href="/">Inicio</a>
+      <span class="migas-sep" aria-hidden="true">›</span>
+      <span>Blog</span>
+    </nav>
+
+    <header class="blog-hero">
+      <div class="accent-rule" aria-hidden="true"></div>
+      <h1>Blog</h1>
+      <p>
+        Cómo pasamos de ideas y prototipos hechos con IA a productos ordenados, con pruebas y listos para operar todos los días.
+      </p>
+    </header>
+
+    <section aria-label="Notas publicadas">
+      <ol class="posts-list">
+        {
+          posts.map((post) => (
+            <li>
+              <article class="post-card">
+                <time class="post-meta" datetime={formatearFechaIso(post.data.fecha)}>
+                  {formatearFechaLarga(post.data.fecha)}
+                </time>
+                <h2>
+                  <a href={`/blog/${post.id}`}>{post.data.title}</a>
+                </h2>
+                <p class="post-excerpt">{post.data.description}</p>
+                <a href={`/blog/${post.id}`} class="post-read-link">
+                  <span class="sq" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 14 14">
+                      <path
+                        d="M5 2 L10 7 L5 12"
+                        stroke="#FFFFFF"
+                        stroke-width="2"
+                        fill="none"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </span>
+                  Leer la nota
+                </a>
+              </article>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+  </div>
+</BlogLayout>
