@@ -1,0 +1,86 @@
+---
+import { getCollection, render } from 'astro:content';
+import BlogLayout from '../layouts/BlogLayout.astro';
+import {
+  AUTOR_NOMBRE,
+  construirCanonicalBlog,
+  construirJsonLdPost,
+  filtrarYOrdenarPosts,
+  formatearFechaIso,
+  formatearFechaLarga,
+} from '../lib/blog.mjs';
+
+export async function getStaticPaths() {
+  const todos = await getCollection('posts');
+  const publicados = filtrarYOrdenarPosts(todos);
+
+  return publicados.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const canonical = construirCanonicalBlog(post.id);
+const publishedIso = formatearFechaIso(post.data.fecha);
+const jsonLd = construirJsonLdPost(post);
+---
+
+<BlogLayout
+  title={post.data.title}
+  description={post.data.description}
+  canonical={canonical}
+  ogType="article"
+  publishedIso={publishedIso}
+  jsonLd={jsonLd}
+>
+  <div class="article-shell">
+    <nav class="migas" aria-label="Migas de pan">
+      <a href="/">Inicio</a>
+      <span class="migas-sep" aria-hidden="true">›</span>
+      <a href="/blog">Blog</a>
+      <span class="migas-sep" aria-hidden="true">›</span>
+      <span>{post.data.title}</span>
+    </nav>
+
+    <article>
+      <header class="article-header">
+        <div class="accent-rule" aria-hidden="true"></div>
+        <h1>{post.data.title}</h1>
+        <p class="article-lead">{post.data.description}</p>
+        <div class="article-byline">
+          <span>Por {AUTOR_NOMBRE}</span>
+          <span aria-hidden="true">·</span>
+          <span>San Miguel de Tucumán</span>
+          <span aria-hidden="true">·</span>
+          <time datetime={publishedIso}>{formatearFechaLarga(post.data.fecha)}</time>
+        </div>
+      </header>
+
+      <div class="prose">
+        <Content />
+      </div>
+
+      <nav class="article-back" aria-label="Volver al blog">
+        <a href="/blog">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M19 12H5" />
+            <path d="m12 19-7-7 7-7" />
+          </svg>
+          Volver al índice del blog
+        </a>
+      </nav>
+    </article>
+  </div>
+</BlogLayout>

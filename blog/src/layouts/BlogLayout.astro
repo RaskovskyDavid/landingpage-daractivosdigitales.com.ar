@@ -1,0 +1,200 @@
+---
+import '../styles/blog.css';
+import { OG_IMAGE_URL, construirUrlWhatsApp } from '../lib/blog.mjs';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  ogType?: 'website' | 'article';
+  publishedIso?: string;
+  jsonLd: Record<string, unknown>;
+  whatsappMensaje?: string;
+}
+
+const {
+  title,
+  description,
+  canonical,
+  ogType = 'website',
+  publishedIso,
+  jsonLd,
+  whatsappMensaje = 'Hola, vengo del sitio web y quiero hacer una consulta.',
+} = Astro.props;
+
+const whatsappHref = construirUrlWhatsApp(whatsappMensaje);
+const fullTitle = `${title} | DAR Activos Digitales`;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" type="image/png" href="/favicon.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="DAR Activos Digitales" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={OG_IMAGE_URL} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={title} />
+    {publishedIso && <meta property="article:published_time" content={publishedIso} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={OG_IMAGE_URL} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav aria-label="Principal" class="site-nav">
+        <a href="/" class="brand-link">
+          <span aria-hidden="true" class="brand-mark">
+            <svg viewBox="0 0 36 36" width="34" height="34" fill="none" style="display: block">
+              <rect width="36" height="36" rx="9" fill="#0B0D3A" />
+              <rect x="5" y="21" width="26" height="10" rx="3" fill="#141852" stroke="#2453FF" stroke-width="1.2" />
+              <line x1="8" y1="23.5" x2="28" y2="23.5" stroke="#3DF5A1" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="10" cy="27" r="1.5" fill="#3DF5A1" />
+              <circle cx="14" cy="27" r="1.5" fill="#22D3EE" />
+              <circle cx="18" cy="27" r="1.5" fill="#3DF5A1" />
+              <circle cx="22" cy="27" r="1.5" fill="#22D3EE" />
+              <circle cx="26" cy="27" r="1.5" fill="#3DF5A1" />
+              <path
+                d="M9 7h14l4 4v12.5H9V7z"
+                fill="#FFFFFF"
+                fill-opacity="0.95"
+                stroke="#CBD5E1"
+                stroke-width="0.8"
+              />
+              <rect x="11.5" y="10" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A" />
+              <rect x="15" y="10" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A" />
+              <rect x="20" y="10" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A" />
+              <rect x="23.5" y="10" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A" />
+              <rect x="13" y="13" width="1.8" height="1.2" rx="0.3" fill="#2453FF" />
+              <rect x="17" y="13" width="1.8" height="1.2" rx="0.3" fill="#2453FF" />
+              <rect x="22" y="13" width="1.8" height="1.2" rx="0.3" fill="#2453FF" />
+              <rect x="11.5" y="16" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A" />
+              <rect x="15.5" y="16" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A" />
+              <rect x="19" y="16" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A" />
+              <rect x="23.5" y="16" width="1.8" height="1.2" rx="0.3" fill="#0B0D3A" />
+              <rect x="13.5" y="19" width="1.8" height="1.2" rx="0.3" fill="#14B8A6" />
+              <rect x="17.5" y="19" width="1.8" height="1.2" rx="0.3" fill="#14B8A6" />
+              <rect x="21.5" y="19" width="1.8" height="1.2" rx="0.3" fill="#14B8A6" />
+            </svg>
+          </span>
+          <span class="brand-dar">DAR</span>
+          <span aria-hidden="true" class="brand-sep"></span>
+          <span class="brand-sub">Activos Digitales</span>
+        </a>
+        <div class="header-links">
+          <a href="/#servicios">Servicios</a>
+          <a href="/mini-tienda">Mini tienda</a>
+          <a href="/servicios/ia-ordenada">IA ordenada</a>
+          <a href="/blog" aria-current="page">Blog</a>
+          <a href="/#destacados">Casos</a>
+          <a href="/#como-trabajo">Cómo trabajo</a>
+          <a href="/#contacto">Contacto</a>
+          <a href="/#contacto" class="header-cta">Solicitá tu app</a>
+          <a href={whatsappHref} target="_blank" rel="noopener" class="header-wa">WhatsApp</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="blog-main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-cols">
+          <div class="footer-col">
+            <strong>Qué desarrollamos</strong>
+            <a href="/mini-tienda">Mini tienda por WhatsApp</a>
+            <a href="/servicios/ia-ordenada">Prototipo con IA a producto</a>
+            <a href="/servicios/paginas-web-apps-tiendas">Páginas web</a>
+            <a href="/servicios/paginas-web-apps-tiendas">Apps a medida</a>
+            <a href="/servicios/paginas-web-apps-tiendas">Tiendas digitales</a>
+            <a href="/servicios/chatbots-whatsapp">Chatbots de ventas</a>
+            <a href="/servicios/sistemas-para-empresas">Sistemas para empresas</a>
+          </div>
+          <div class="footer-col">
+            <strong>Recursos</strong>
+            <a href="/blog">Blog</a>
+            <a href="/#destacados">Casos reales</a>
+            <a href="/servicios/sistemas-para-empresas">Diagnóstico previo</a>
+          </div>
+          <div class="footer-col">
+            <strong>Sobre mí</strong>
+            <a href="/#trayectoria">Trayectoria</a>
+            <span>San Miguel de Tucumán, Argentina</span>
+          </div>
+          <div class="footer-col">
+            <strong>Contacto</strong>
+            <a href={whatsappHref} target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:daractivosdigitales@gmail.com">daractivosdigitales@gmail.com</a>
+          </div>
+          <div class="footer-col">
+            <strong>Perfiles</strong>
+            <a href="https://www.linkedin.com/company/dar-activos-digitales/" target="_blank" rel="noopener">
+              LinkedIn de la empresa
+            </a>
+            <a href="https://www.linkedin.com/in/david-ariel-raskovsky/" target="_blank" rel="noopener">
+              LinkedIn de David
+            </a>
+            <a href="https://github.com/RaskovskyDavid" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <div class="footer-col">
+            <strong>Legales</strong>
+            <a href="/privacy-policy">Política de Privacidad</a>
+            <a href="/privacidad">Registro Privacidad</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span class="footer-locale">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18M12 3c-2.5 2.6-2.5 15.4 0 18" />
+            </svg>
+            Español (Argentina)
+          </span>
+          <a href="/privacy-policy">Privacidad</a>
+          <span class="footer-copy">© 2026 DAR Activos Digitales · Ing. David Ariel Raskovsky</span>
+        </div>
+      </div>
+    </footer>
+
+    <a href={whatsappHref} target="_blank" rel="noopener" class="wa-float">
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M4 5h16v11H9l-5 4z" />
+        <path d="M8 10h8M8 13h5" />
+      </svg>
+      Escribinos por WhatsApp
+    </a>
+  </body>
+</html>
